@@ -1,5 +1,8 @@
 Welcome to the bug-free-rotary-phone-QUEBEC wiki!
 
+<img width="220" alt="Screenshot 2024-03-04 at 9 33 49 PM" src="https://github.com/jparker13/bug-free-rotary-phone-QUEBEC/assets/145712403/f9607aa1-7766-40be-9cfe-55d14fd0d331">
+
+
 
 ```json
 
